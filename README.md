@@ -1,48 +1,60 @@
-<br clear="both">
-
 <div align="center">
-  <img height="250" src="https://camo.githubusercontent.com/64caf9016869591bbcf79720ad78d0645d4ae11549961c8f47f9cb595838b2e3/68747470733a2f2f63646e612e61727473746174696f6e2e636f6d2f702f6173736574732f696d616765732f696d616765732f3032312f3732302f3932302f6f726967696e616c2f706978656c2d6a6566662d6d6172696f2e6769663f31353732373039343333"  />
+
+<img width="100%" alt="Aryan Kumar" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:172554,100:2563EB&height=200&section=header&text=Aryan%20Kumar&fontSize=54&fontColor=FFFFFF&fontAlignY=38&desc=Software%20Engineer%20%2F%20Builder&descAlignY=62&descSize=17&animation=fadeIn" />
+
+<a href="https://github.com/Aryan16Kumar">
+  <img alt="AI agents, developer tools, and software engineering" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&pause=1100&color=58A6FF&center=true&vCenter=true&width=600&lines=Building+with+AI.;Engineering+useful+products.;Always+learning%2C+always+shipping." />
+</a>
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aryan-kumar-04478a365/)
+[![GitHub](https://img.shields.io/badge/GitHub-Explore%20my%20work-30363D?style=flat-square&logo=github&logoColor=white)](https://github.com/Aryan16Kumar?tab=repositories)
+
 </div>
 
-###
+## $ whoami
 
-<h1 align="center">Hey 👋What's Up?</h1>
+I’m a computer science student and software engineering intern interested in building practical products at the intersection of **AI, automation, and software engineering**.
 
-###
+- Currently exploring agentic AI, backend engineering, and developer tooling.
+- I enjoy taking ideas from prototype to usable product.
+- Always up for building something interesting with curious people.
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=tailwind" height="60" alt="tailwindcss logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=py" height="60" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="60" alt="css logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="60" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="60" alt="c logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="60" alt="javascript logo"  />
-</div>
+## Selected work
 
-###
+| Project | What it does |
+| :--- | :--- |
+| 🌍 **[Earth Jukebox](https://github.com/Aryan16Kumar/Earth-Jukebox)** | An interactive globe that helps people experience Earth through data, imagery, and sound. |
+| ⚡ **[Headroom](https://github.com/Aryan16Kumar/Headroom)** | A browser extension for tracking Claude usage and making the most of your available limits. |
+| 🛡️ **[Aegis](https://github.com/Aryan16Kumar/Aegis)** | Exploring defenses against model distillation attacks. |
 
-<div align="center">
-  <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
-</div>
+## My toolkit
 
-###
+**Languages**
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=Aryan16Kumar&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5&order=3" height="150" alt="streak graph"  />
-  <img src="https://github-profile-trophy.vercel.app?username=Aryan16Kumar&theme=dracula&column=-1&row=1&margin-w=8&margin-h=8&no-bg=false&no-frame=false&order=4" height="150" alt="trophy graph"  />
-</div>
+<img alt="Python, JavaScript, TypeScript, C, Java" src="https://skillicons.dev/icons?i=py,js,ts,c,java&theme=dark" />
 
-###
+**Web & data**
 
-<br clear="both">
+<img alt="HTML, CSS, Tailwind, PostgreSQL, Supabase, Firebase" src="https://skillicons.dev/icons?i=html,css,tailwind,postgres,supabase,firebase&theme=dark" />
+
+**Engineering & deployment**
+
+<img alt="Git, GitHub, Docker, Linux, Vercel, VS Code" src="https://skillicons.dev/icons?i=git,github,docker,linux,vercel,vscode&theme=dark" />
+
+`AI agents` · `Workflow automation` · `APIs` · `Browser extensions` · `CI/CD`
+
+## Activity
 
 <div align="center">
-  <img height="30" src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif"  />
+
+<img alt="GitHub contribution streak" src="https://streak-stats.demolab.com?user=Aryan16Kumar&theme=github-dark-blue&hide_border=true&background=00000000&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF" />
+
 </div>
 
-###
+---
+
+<div align="center">
+  <sub>Curiosity in. Code out. Repeat.</sub>
+  <br />
+  <img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:172554,100:2563EB&height=90&section=footer" />
+</div>
