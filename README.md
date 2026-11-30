@@ -3,7 +3,7 @@
 <img width="100%" alt="Aryan Kumar" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:172554,100:2563EB&height=200&section=header&text=Aryan%20Kumar&fontSize=54&fontColor=FFFFFF&fontAlignY=38&desc=Software%20Engineer%20%2F%20Builder&descAlignY=62&descSize=17&animation=fadeIn" />
 
 <a href="https://github.com/Aryan16Kumar">
-  <img alt="AI agents, developer tools, and software engineering" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&pause=1100&color=58A6FF&center=true&vCenter=true&width=600&lines=Building+with+AI.;Engineering+useful+products.;Always+learning%2C+always+shipping." />
+  <img alt="AI agents, developer tools, and software engineering" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&pause=1100&color=58A6FF&center=true&vCenter=true&width=600&lines=Building+with+LangGraph.;Exploring+long-horizon+agents.;Always+learning%2C+always+shipping." />
 </a>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aryan-kumar-04478a365/)
@@ -15,7 +15,7 @@
 
 I’m a computer science student and software engineering intern interested in building practical products at the intersection of **AI, automation, and software engineering**.
 
-- Currently exploring agentic AI, backend engineering, and developer tooling.
+- Currently working with **LangGraph** and learning how to build reliable **long-horizon AI agents** that can plan, maintain context, and execute complex multi-step tasks.
 - I enjoy taking ideas from prototype to usable product.
 - Always up for building something interesting with curious people.
 
@@ -41,7 +41,7 @@ I’m a computer science student and software engineering intern interested in b
 
 <img alt="Git, GitHub, Docker, Linux, Vercel, VS Code" src="https://skillicons.dev/icons?i=git,github,docker,linux,vercel,vscode&theme=dark" />
 
-`AI agents` · `Workflow automation` · `APIs` · `Browser extensions` · `CI/CD`
+`LangGraph` · `AI agents` · `Workflow automation` · `APIs` · `Browser extensions` · `CI/CD`
 
 ## Activity
 
