@@ -7,6 +7,7 @@ from urllib.request import Request, urlopen
 
 OUT = Path(__file__).resolve().parents[2] / 'assets' / 'pixel-studio'
 USER = 'Aryan16Kumar'
+ABOUT = 'Working on how AI agents remember what matters and learn from experience.'
 PROJECTS = ['Headroom', 'Aegis', 'Project20', 'Earth-Jukebox']
 MONITOR = ['Earth-Jukebox', 'Headroom']
 GREEN, WHITE, GREY = '#7bcc70', '#f0f6fc', '#9da4ae'
@@ -135,11 +136,11 @@ def about(avatar,followers,count,stars):
     image=base64.b64encode(avatar).decode()
     fmt='png' if avatar.startswith(b'\x89PNG') else 'jpeg'
     body=[dots(36,40,'> ABOUT',2,GREEN),label(36,103,'Aryan Kumar',30,WHITE,800,SANS,'letter-spacing="-1.25"'),
-          label(36,140,'TypeScript developer. Working on Project20 right now.',17),
+          label(36,140,ABOUT,17),
           label(36,190,f'{followers} followers · {count} repositories · ★ {stars} stars',13,GREY,400,MONO),
           rect(726,57,124,124,'none',0,'stroke="#f0f6fc" stroke-width="3"'),
           f'<image x="732" y="63" width="112" height="112" href="data:image/{fmt};base64,{image}"/>']
-    save('about',880,230,'\n'.join(body),'About Aryan Kumar • TypeScript developer')
+    save('about',880,230,'\n'.join(body),f'About Aryan Kumar • {ABOUT}')
 
 def stats(commits,prs,stars,best):
     blocks=[]
