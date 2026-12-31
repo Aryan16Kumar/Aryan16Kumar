@@ -4,7 +4,7 @@
 
 [GitHub](https://github.com/Aryan16Kumar)
 
-<p><img src="assets/pixel-studio/about.svg" width="100%" alt="About Aryan Kumar, Working on how AI agents remember what matters and learn from experience." /></p>
+<p><img src="assets/pixel-studio/about.svg?v=2" width="100%" alt="About Aryan Kumar, Working on how AI agents remember what matters and learn from experience." /></p>
 
 <p><img src="assets/pixel-studio/stats.svg" width="100%" alt="Commits, pull requests, stars and best streak" /></p>
 
