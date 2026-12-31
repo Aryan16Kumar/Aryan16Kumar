@@ -1,0 +1,46 @@
+name: Refresh Pixel Studio
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 2 * * *'
+    - cron: '17 0-1,3-23 * * *'
+    - cron: '47 * * * *'
+
+permissions:
+  contents: write
+concurrency:
+  group: pixel-studio
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.repository == 'Aryan16Kumar/Aryan16Kumar'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Refresh the window
+        id: weather
+        continue-on-error: true
+        env:
+          PIXEL_WEATHER: ${{ vars.PIXEL_WEATHER }}
+        run: python3 -B .github/scripts/weather.py
+      - name: Render public profile data once daily or on demand
+        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '17 2 * * *'
+        id: profile
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 -B .github/scripts/studio.py
+      - name: Commit changed artwork
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- assets/pixel-studio/*.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh Pixel Studio cards"
+            git push
+          fi
+      - name: Report API errors
+        if: steps.weather.outcome == 'failure' || steps.profile.outcome == 'failure'
+        run: exit 1
